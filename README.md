@@ -19,9 +19,8 @@
  I am a passionate <b> Undergraduate Software Engineer</b> from Sri Lanka. I enjoy building web applications and exploring new technologies. When I'm not coding, you can find me gaming or learning about the latest tech trends.
 </p>
 
-- 🌱 I’m currently learning **React, Node.js**
+- 🌱 I’m currently learning **Nest Js, Python**
 - 👨‍💻 All of my projects are available at [My Portfolio](https://heshithasandeepa.github.io/Portfolio-webSite/)
-- 💬 Ask me about **HTML, CSS, JavaScript, Python**
 - ⚡ Fun fact: **I'm a hardcore Gamer 🎮**
 - 📫 Reach me at: **hesithedg@gmail.com**
 
